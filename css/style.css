@@ -1,0 +1,225 @@
+
+/* =========================================
+   01 - Configurações gerais
+========================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f7f5ef;
+    color: #211a35;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    font-weight: bold;
+}
+
+
+/* =========================================
+   02 - Navbar
+========================================= */
+
+.navbar {
+    background-color: #211a35 !important;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: #ffb547;
+    font-size: 24px;
+}
+
+.navbar-brand:hover {
+    color: #ffffff;
+}
+
+.nav-link {
+    color: #ffffff;
+}
+
+.nav-link:hover {
+    color: #ffb547;
+}
+
+
+/* =========================================
+   03 - Banner de apresentação
+========================================= */
+
+.hero {
+    background: linear-gradient(135deg, #211a35, #7950c9);
+    color: #ffffff;
+}
+
+.hero h1 {
+    font-weight: bold;
+}
+
+
+/* =========================================
+   04 - Contadores
+========================================= */
+
+#totalCadastrado,
+#totalExibido,
+#totalQuebraCabecas {
+    color: #7950c9;
+}
+
+
+/* =========================================
+   05 - Cards
+========================================= */
+
+.card {
+    border: 1px solid #e5e1eb;
+    border-radius: 15px;
+    background-color: #ffffff;
+}
+
+/* Cards dos produtos */
+
+#listaProdutos .card {
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+#listaProdutos .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+    color: #211a35;
+    font-weight: bold;
+}
+
+.categoria-produto {
+    color: #7950c9;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.preco-original {
+    color: #6c757d;
+    text-decoration: line-through;
+}
+
+.preco-final {
+    color: #211a35;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.desconto-produto {
+    color: #7950c9;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   06 - Botões
+========================================= */
+
+.btn {
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #7950c9;
+    border-color: #7950c9;
+}
+
+.btn-primary:hover {
+    background-color: #6340aa;
+    border-color: #6340aa;
+}
+
+.btn-warning {
+    background-color: #ffb547;
+    border-color: #ffb547;
+    color: #211a35;
+}
+
+.btn-warning:hover {
+    background-color: #efa32f;
+    border-color: #efa32f;
+}
+
+
+/* =========================================
+   07 - Formulário
+========================================= */
+
+.form-label {
+    font-weight: bold;
+}
+
+.form-control,
+.form-select {
+    border-radius: 8px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #7950c9;
+    box-shadow: 0 0 0 3px rgba(121, 80, 201, 0.2);
+}
+
+#painelFormulario {
+    border-top: 4px solid #7950c9;
+}
+
+
+/* =========================================
+   08 - Seção Sobre
+========================================= */
+
+#sobre {
+    background-color: #ebe5f5;
+    border-radius: 15px;
+    padding: 30px 20px;
+}
+
+
+/* =========================================
+   09 - Rodapé
+========================================= */
+
+footer {
+    background-color: #211a35 !important;
+}
+
+footer h3 {
+    color: #ffb547;
+}
+
+
+/* =========================================
+   10 - Modal de exclusão
+========================================= */
+
+.modal-content {
+    border-radius: 15px;
+}
+
+.modal-title {
+    font-weight: bold;
+}
+
+
+/* =========================================
+   11 - Responsividade
+========================================= */
+
+@media (max-width: 767px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+}
